@@ -1,0 +1,8 @@
+﻿BGM
+タイムベンド.mp3	：https://dova-s.jp/bgm/detail/1488
+
+SE
+sfx-Thruster.ogg		：https://unity-connect-prd.storage.googleapis.com/20250521/d55e8ac8-1cda-484c-aef0-a12fbeee9e82/sfx-Thruster.ogg
+maou_se_system49.wav	：https://maou.audio/se_system49/
+maou_se_battle_explosion06.wav		：https://maou.audio/se_battle_explosion06/
+maou_se_onepoint23.wav	：https://maou.audio/se_onepoint23/
